@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T17:44:57.601Z",
+  "updated_at": "2026-12-25T17:42:15.609Z",
   "source": "https://www.sunat.gob.pe/descargaPRR/padron_reducido_ruc.zip",
-  "total_records": 18605655,
+  "total_records": 18607242,
   "prefixes_count": 1974,
   "columns": [
     "ruc",
